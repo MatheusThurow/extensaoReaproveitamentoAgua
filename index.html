@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Site educativo simples sobre reaproveitamento de agua e captacao de agua da chuva."
+    />
+    <title>Reaproveitamento de Agua</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteudo</a>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        Agua em Casa
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu-button>
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menu</span>
+      </button>
+
+      <nav id="menu" class="nav" data-menu>
+        <a href="#o-que-e">O que e</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#captacao">Captacao</a>
+        <a href="#calculadora">Atividade</a>
+        <a href="#cuidados">Cuidados</a>
+        <a href="#fontes">Fontes</a>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio">
+        <div class="hero-text">
+          <p class="tag">Projeto educativo</p>
+          <h1>Reaproveitamento de agua</h1>
+          <p>
+            Agua potavel e preciosa. Muitas tarefas do dia a dia podem usar agua reaproveitada,
+            desde que ela seja coletada, armazenada e usada com cuidado.
+          </p>
+          <a class="button" href="#captacao">Ver como captar agua da chuva</a>
+        </div>
+
+        <figure class="hero-figure">
+          <img
+            src="assets/images/captacao-agua-chuva.png"
+            alt="Casa coletando agua da chuva por calhas, filtro e reservatorio para irrigar uma horta"
+          />
+          <figcaption>Exemplo de sistema: telhado, calha, filtro, reservatorio e uso no jardim.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section light" id="o-que-e">
+        <div class="container two-cols">
+          <div>
+            <p class="tag">Comece por aqui</p>
+            <h2>O que e reaproveitar agua?</h2>
+          </div>
+          <div class="explain-box">
+            <p>
+              E usar novamente uma agua que ainda serve para alguma atividade. Ela nao precisa ser
+              usada para beber. Pode servir para lavar quintal, regar plantas, limpar pisos ou dar
+              descarga.
+            </p>
+            <p class="important">
+              Regra simples: agua reaproveitada deve ser usada apenas em tarefas compativeis com sua qualidade.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="importancia">
+        <div class="container">
+          <p class="tag">Por que isso importa?</p>
+          <h2>Quando economizamos agua potavel, ajudamos todo mundo.</h2>
+
+          <div class="lesson-grid">
+            <article>
+              <span class="lesson-icon" aria-hidden="true">1</span>
+              <h3>Ajuda o ambiente</h3>
+              <p>Menos retirada de rios, lagos e aquiferos.</p>
+            </article>
+            <article>
+              <span class="lesson-icon" aria-hidden="true">2</span>
+              <h3>Ajuda a casa</h3>
+              <p>Reduz o consumo de agua tratada em tarefas simples.</p>
+            </article>
+            <article>
+              <span class="lesson-icon" aria-hidden="true">3</span>
+              <h3>Ajuda a comunidade</h3>
+              <p>Mais pessoas ficam preparadas para periodos de seca.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section light" id="tipos">
+        <div class="container">
+          <p class="tag">Tipos principais</p>
+          <h2>De onde vem a agua reaproveitada?</h2>
+
+          <div class="cards">
+            <article>
+              <h3>Agua da chuva</h3>
+              <p>Cai no telhado, passa pelas calhas e pode ser guardada em uma cisterna.</p>
+              <strong>Uso comum:</strong>
+              <span>regar plantas, lavar area externa e dar descarga.</span>
+            </article>
+            <article>
+              <h3>Aguas cinzas</h3>
+              <p>Vem de chuveiro, pia do banheiro, tanque ou maquina de lavar.</p>
+              <strong>Precisa de cuidado:</strong>
+              <span>deve passar por tratamento antes do reuso.</span>
+            </article>
+            <article>
+              <h3>Efluente tratado</h3>
+              <p>E agua usada que passou por tratamento em sistema adequado.</p>
+              <strong>Uso comum:</strong>
+              <span>empresas, condominios, industrias e limpeza urbana.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="captacao">
+        <div class="container">
+          <p class="tag">Aprenda a fazer</p>
+          <h2>Sistema simples de captacao de agua da chuva</h2>
+          <p class="lead">
+            Este exemplo e para usos nao potaveis. A agua da chuva nao deve ser bebida sem tratamento
+            e orientacao tecnica.
+          </p>
+
+          <div class="rain-system">
+            <div class="flow" aria-label="Fluxo do sistema de captacao">
+              <div>
+                <span>1</span>
+                <strong>Telhado</strong>
+                <p>A chuva cai sobre uma superficie limpa.</p>
+              </div>
+              <div>
+                <span>2</span>
+                <strong>Calha</strong>
+                <p>A calha leva a agua ate o tubo.</p>
+              </div>
+              <div>
+                <span>3</span>
+                <strong>Filtro</strong>
+                <p>Folhas e sujeiras maiores ficam retidas.</p>
+              </div>
+              <div>
+                <span>4</span>
+                <strong>Cisterna</strong>
+                <p>A agua fica guardada em reservatorio fechado.</p>
+              </div>
+              <div>
+                <span>5</span>
+                <strong>Uso</strong>
+                <p>A agua e usada no jardim, limpeza ou descarga.</p>
+              </div>
+            </div>
+
+            <div class="how-to">
+              <h3>Materiais basicos</h3>
+              <ul>
+                <li>Calhas e tubos de PVC.</li>
+                <li>Tela para segurar folhas.</li>
+                <li>Filtro simples.</li>
+                <li>Reservatorio com tampa.</li>
+                <li>Torneira ou bomba pequena.</li>
+                <li>Placa: "agua nao potavel".</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="warning">
+            <strong>Atencao:</strong> mantenha a cisterna sempre fechada para evitar sujeira e mosquitos.
+            Identifique as torneiras para ninguem beber por engano.
+          </div>
+        </div>
+      </section>
+
+      <section class="section light" id="calculadora">
+        <div class="container activity">
+          <div>
+            <p class="tag">Atividade pratica</p>
+            <h2>Quanto meu telhado pode captar?</h2>
+            <p>
+              Para estimar, use esta ideia: cada 1 mm de chuva em 1 m2 de telhado gera perto de
+              1 litro de agua. O sistema perde um pouco por sujeira, vento e descarte inicial.
+            </p>
+          </div>
+
+          <form class="calculator" data-calculator>
+            <label>
+              Area do telhado em m2
+              <input type="number" name="area" min="1" max="10000" value="50" required />
+            </label>
+            <label>
+              Chuva no mes em mm
+              <input type="number" name="rain" min="1" max="1000" value="120" required />
+            </label>
+            <label>
+              Aproveitamento
+              <select name="efficiency">
+                <option value="0.75">75% - sistema simples</option>
+                <option value="0.85" selected>85% - sistema bem cuidado</option>
+                <option value="0.9">90% - sistema muito bem cuidado</option>
+              </select>
+            </label>
+            <output class="result" data-result aria-live="polite">Potencial: 5.100 litros por mes.</output>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="aplicacoes">
+        <div class="container">
+          <p class="tag">Exemplos do dia a dia</p>
+          <h2>Onde posso usar agua reaproveitada?</h2>
+
+          <div class="examples">
+            <div><strong>Em casa:</strong> plantas, quintal, descarga e limpeza externa.</div>
+            <div><strong>Na escola:</strong> horta, jardim e limpeza de patios.</div>
+            <div><strong>Na empresa:</strong> lavagem de piso, jardinagem e processos que nao exigem agua potavel.</div>
+            <div><strong>No campo:</strong> hortas, irrigacao localizada e limpeza de instalacoes.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section light" id="cuidados">
+        <div class="container">
+          <p class="tag">Checklist</p>
+          <h2>Cuidados antes de usar</h2>
+
+          <div class="checklist">
+            <label><input type="checkbox" /> Nao beber agua da chuva sem tratamento adequado.</label>
+            <label><input type="checkbox" /> Fechar bem o reservatorio.</label>
+            <label><input type="checkbox" /> Limpar calhas, telas e filtros.</label>
+            <label><input type="checkbox" /> Separar a agua reaproveitada da agua potavel.</label>
+            <label><input type="checkbox" /> Usar aviso em torneiras: "agua nao potavel".</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="dados">
+        <div class="container">
+          <p class="tag">Curiosidades</p>
+          <h2>Dados para lembrar</h2>
+
+          <div class="facts">
+            <article>
+              <strong>1 mm + 1 m2</strong>
+              <p>pode gerar aproximadamente 1 litro de agua antes das perdas.</p>
+            </article>
+            <article>
+              <strong>90 trilhoes de litros</strong>
+              <p>foi a retirada anual estimada de agua no Brasil, referencia 2022, segundo a ANA.</p>
+            </article>
+            <article>
+              <strong>2,1 bilhoes de pessoas</strong>
+              <p>ainda nao tinham agua potavel gerida com seguranca em 2024, segundo UNICEF/OMS.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="fontes">
+      <div class="container">
+        <h2>Fontes consultadas</h2>
+        <ul>
+          <li><a href="https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/usos-da-agua/usos-da-agua" target="_blank" rel="noreferrer">ANA - Usos da agua</a></li>
+          <li><a href="https://www.snirh.gov.br/portal/centrais-de-conteudos/conjuntura-dos-recursos-hidricos" target="_blank" rel="noreferrer">SNIRH/ANA - Conjuntura dos Recursos Hidricos</a></li>
+          <li><a href="https://data.unicef.org/topic/water-and-sanitation/" target="_blank" rel="noreferrer">UNICEF Data - Water and Sanitation</a></li>
+          <li><a href="https://www.epa.gov/waterreuse/basic-information-about-water-reuse" target="_blank" rel="noreferrer">EPA - Water Reuse</a></li>
+          <li><a href="https://www.gov.br/agricultura/pt-br/assuntos/noticias/2022/embrapa-lanca-cartilha-sobre-o-uso-da-agua-da-chuva-na-producao-animal" target="_blank" rel="noreferrer">Embrapa - Agua da chuva em cisternas</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
