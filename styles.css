@@ -98,6 +98,25 @@ a {
   font-weight: 800;
 }
 
+.rain-brand svg {
+  width: 25px;
+  height: 25px;
+}
+
+.rain-brand path:first-child {
+  fill: #d9f4ff;
+  stroke: #ffffff;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.rain-brand path:last-child {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -144,6 +163,326 @@ a {
 
 .menu-icon::after {
   transform: translateY(5px);
+}
+
+.poster-hero {
+  scroll-margin-top: 84px;
+  padding: clamp(18px, 4vw, 42px) 0 clamp(44px, 7vw, 80px);
+  background:
+    radial-gradient(circle at 16% 12%, rgba(255, 226, 122, 0.25), transparent 28%),
+    linear-gradient(180deg, #ffffff 0%, #fffdf7 100%);
+}
+
+.poster-card {
+  width: min(1120px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: clamp(22px, 4vw, 46px);
+  background: #fffefa;
+  border: 3px solid #d9e8d7;
+  border-radius: 18px;
+  box-shadow: 0 22px 60px rgba(24, 51, 58, 0.14);
+}
+
+.poster-title {
+  display: grid;
+  gap: 18px;
+  max-width: 760px;
+}
+
+.poster-title h1 {
+  color: #092c5c;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(2.9rem, 7vw, 6.8rem);
+  font-weight: 900;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.poster-title h1 span,
+.poster-title h1 strong {
+  display: block;
+}
+
+.poster-title h1 strong {
+  color: #3277b7;
+}
+
+.poster-title p {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 14px 22px;
+  color: #141414;
+  background: #ffdc5c;
+  border-radius: 14px;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(1.1rem, 2.7vw, 1.8rem);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.poster-main {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.72fr) minmax(420px, 1.28fr);
+  gap: clamp(18px, 4vw, 48px);
+  align-items: center;
+  margin-top: clamp(20px, 4vw, 42px);
+}
+
+.poster-steps {
+  display: grid;
+  gap: clamp(18px, 4vw, 36px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.poster-steps li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 18px;
+  align-items: start;
+  min-height: 86px;
+}
+
+.poster-steps li::after {
+  position: absolute;
+  top: 24px;
+  right: -72px;
+  width: 58px;
+  height: 3px;
+  background: #1f5f9d;
+  border-radius: 999px;
+  content: "";
+}
+
+.poster-steps li:nth-child(2)::after {
+  right: -92px;
+  width: 78px;
+}
+
+.poster-steps li:nth-child(3)::after {
+  right: -108px;
+  width: 94px;
+}
+
+.poster-steps li:nth-child(4)::after {
+  right: -88px;
+  width: 74px;
+}
+
+.poster-steps span {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  color: #fff;
+  background: #2c79bd;
+  border-radius: 50%;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.12);
+}
+
+.poster-steps p {
+  margin: 2px 0 0;
+  color: #111;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(1.05rem, 2vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.poster-illustration {
+  min-width: 0;
+}
+
+.poster-illustration svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.poster-illustration * {
+  vector-effect: non-scaling-stroke;
+}
+
+.cloud path:first-child {
+  fill: #bde5fb;
+  stroke: #1c4f82;
+  stroke-width: 5;
+}
+
+.cloud path:last-child {
+  fill: none;
+  stroke: #2d78b7;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.roof path:first-child {
+  fill: #ee7f2f;
+  stroke: #111;
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+
+.roof path:not(:first-child) {
+  fill: none;
+  stroke: #8d3f13;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.water-line {
+  fill: none;
+  stroke: #2b9de0;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+
+.gutter path {
+  fill: #e9ecec;
+  stroke: #151515;
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+
+.filter rect {
+  fill: #f3f2e9;
+  stroke: #151515;
+  stroke-width: 5;
+}
+
+.filter path {
+  fill: none;
+  stroke: #335d27;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.barrel ellipse,
+.barrel > path:nth-child(2),
+.barrel > path:nth-child(3) {
+  fill: #2e82c5;
+  stroke: #121212;
+  stroke-width: 5;
+}
+
+.barrel-shine {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 10;
+  stroke-linecap: round;
+}
+
+.drop-mark {
+  fill: #aee6ff;
+  stroke: #111;
+  stroke-width: 5;
+}
+
+.tap {
+  fill: #dedede;
+  stroke: #111;
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+
+.watering path {
+  fill: #ffd64f;
+  stroke: #111;
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+
+.plant path {
+  fill: none;
+  stroke: #376f30;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.plant ellipse {
+  fill: #68b85d;
+  stroke: #1f4d22;
+  stroke-width: 4;
+}
+
+.ground {
+  fill: #8bcf69;
+  opacity: 0.85;
+}
+
+.poster-benefits {
+  position: relative;
+  margin-top: clamp(24px, 4vw, 42px);
+  padding: 30px 20px 22px;
+  border: 3px solid #5ea15c;
+  border-radius: 18px;
+}
+
+.poster-benefits h2 {
+  position: absolute;
+  top: -25px;
+  left: 30px;
+  width: fit-content;
+  padding: 8px 22px;
+  color: #fff;
+  background: #5ea15c;
+  border-radius: 10px;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.45rem;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.poster-benefits > div {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.poster-benefits article {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 8px 12px;
+  text-align: center;
+  border-right: 2px solid #a5c995;
+}
+
+.poster-benefits article:last-child {
+  border-right: 0;
+}
+
+.poster-benefits span {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  color: #fff;
+  background: #2c79bd;
+  border-radius: 50% 50% 50% 10px;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+
+.poster-benefits strong {
+  color: #224b2b;
+  font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.03rem;
+  text-transform: uppercase;
+}
+
+.poster-benefits p {
+  margin: 0;
+  color: #222;
+  font-size: 0.95rem;
+  line-height: 1.35;
 }
 
 .hero {
@@ -238,6 +577,7 @@ h3 {
 }
 
 .section {
+  scroll-margin-top: 84px;
   padding: clamp(48px, 8vw, 82px) 0;
 }
 
@@ -556,6 +896,38 @@ h3 {
   .facts {
     grid-template-columns: 1fr;
   }
+
+  .poster-card {
+    padding: 20px;
+  }
+
+  .poster-main {
+    grid-template-columns: 1fr;
+  }
+
+  .poster-steps li::after {
+    display: none;
+  }
+
+  .poster-steps {
+    gap: 14px;
+  }
+
+  .poster-steps li {
+    min-height: auto;
+    padding: 12px;
+    background: #fff;
+    border: 2px solid #d9e8d7;
+    border-radius: 14px;
+  }
+
+  .poster-benefits > div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .poster-benefits article:nth-child(2) {
+    border-right: 0;
+  }
 }
 
 @media (max-width: 620px) {
@@ -574,6 +946,28 @@ h3 {
 
   .button {
     width: 100%;
+  }
+
+  .poster-title h1 {
+    font-size: clamp(2.35rem, 13vw, 4.4rem);
+  }
+
+  .poster-title p {
+    width: 100%;
+    text-align: center;
+  }
+
+  .poster-benefits > div {
+    grid-template-columns: 1fr;
+  }
+
+  .poster-benefits article {
+    border-right: 0;
+    border-bottom: 2px solid #a5c995;
+  }
+
+  .poster-benefits article:last-child {
+    border-bottom: 0;
   }
 }
 

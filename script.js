@@ -18,7 +18,7 @@ function updateCalculation() {
   const efficiency = Number(data.get("efficiency"));
   const liters = Math.max(0, area * rain * efficiency);
 
-  result.textContent = `Potencial: ${formatLiters(liters)} litros por mes.`;
+  result.textContent = `Potencial: ${formatLiters(liters)} litros por mês.`;
 }
 
 if (menuButton && menu) {
